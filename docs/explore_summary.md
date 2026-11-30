@@ -81,24 +81,24 @@
 
 能力名稱為建議值，實際以 OpenSpec 產生的資料夾名稱為準。負責欄中「學生端成員」指負責 `public/student/` 與 server 核心者，「教師端成員」指負責 `public/teacher/` 與資料進出者。
 
-| 能力（spec） | 內容 | 優先級 | 負責 | 進度（2026-11-21） |
+| 能力（spec） | 內容 | 優先級 | 負責 | 進度（2026-11-30） |
 | --- | --- | --- | --- | --- |
 | api-contract-and-session-lifecycle | API 契約、階段狀態機、全員同步（2 秒內）、統一錯誤格式（已完成並歸檔） | P0 | 學生端成員 | 已歸檔 |
-| groups-and-entry | 組別設定、學生進場、換組、重連、靜態檔案提供 | P0 | 學生端成員（API 與學生端）；教師端成員（組別設定畫面） | 已歸檔（PR #2 合併進 feat/student-quiz） |
+| groups-and-entry | 組別設定、學生進場、換組、重連、靜態檔案提供 | P0 | 學生端成員（API 與學生端）；教師端成員（組別設定畫面） | 已歸檔 |
 | guided-notes-import | 匯入、摘要確認、動態辨識 | P0 | 教師端成員 | 已歸檔 |
-| buzz-in-submission | 送出、鎖定、server 排序、競態處理、題目資料結構 | P0 | 學生端成員 | 已歸檔（`add-buzz-in-submission`，PR #8 已合併） |
-| student-answering-ui | 搶答中作答畫面：題號格、作答、草稿、送出、鎖定、同組同步、重連（第 6 節第 4、5、6、7、8、10 項） | P0 | 學生端成員 | 規劃文件已備（`add-student-answering-ui`），待 apply |
-| student-results | 結束後結果頁：各題搶答成功組別與答案、自己組各題順位（第 6 節第 9 項） | P0 | 學生端成員 | 未開始（依賴 question-results） |
-| question-results | `computeResults()` 純函式：由作答紀錄推導每題判定結果（先到先得、過濾作廢；公平順位與老師改選之後各自加入），供結果頁、監看、匯出共用 | P0 | 教師端成員 | 實作完成，已合併，待歸檔（`add-results-computation`） |
-| teacher-monitoring-results | 監看、結果（老師登入已由 teacher-auth／teacher-console 完成，不再屬於此能力） | P0 | 教師端成員（資料來源為 server） | 未開始 |
-| export-guided-notes | 寫回 xlsx | P0 | 教師端成員 | 未開始（須依 D12 v0.6 改為 Google Sheets 寫回，見 O6） |
-| countdown | 倒數與自動結束（含 D19 重設活動） | P1 | 學生端成員（server 計時、學生端顯示）；教師端成員（老師設定）。學生端成員無法開發，server 與控制台由教師端成員以 `add-countdown-and-reset` 接手；學生頁顯示由 `add-student-countdown-and-reset` 處理 | 實作中（`add-countdown-and-reset`） |
-| csv-export | 匯出活動結果 | P1 | 教師端成員 | 未開始（8 欄、本地時間） |
-| void-submission | D24 作廢 | P1 | 教師端成員（server 與操作畫面，學生端成員無法開發時接手）；學生端頁面提示由 `add-student-void-notice` 處理 | 實作中（`add-submission-void`） |
+| buzz-in-submission | 送出、鎖定、server 排序、競態處理、題目資料結構 | P0 | 學生端成員 | 已歸檔（`add-buzz-in-submission`） |
+| student-answering-ui | 搶答中作答畫面：題號格、作答、草稿、送出、鎖定、同組同步、重連（第 6 節第 4、5、6、7、8、10 項） | P0 | 學生端成員 | 已歸檔（`add-student-answering-ui`） |
+| student-results | 結束後結果頁：各題搶答成功組別與答案、自己組各題順位（第 6 節第 9 項） | P0 | 學生端成員 | 已歸檔（`add-student-results`） |
+| question-results | `computeResults()` 純函式：由作答紀錄推導每題判定結果（先到先得、過濾作廢；公平順位與老師改選之後各自加入），供結果頁、監看、匯出共用 | P0 | 教師端成員 | 已歸檔（`add-results-computation`） |
+| teacher-monitoring-results | 監看、結果（老師登入已由 teacher-auth／teacher-console 完成，不再屬於此能力） | P0 | 教師端成員（資料來源為 server） | 已歸檔（`add-teacher-monitoring`） |
+| export-guided-notes | 寫回 xlsx | P0 | 教師端成員 | 已歸檔（`add-guided-notes-export`，Google Sheets 寫回，見 O6） |
+| countdown | 倒數與自動結束（含 D19 重設活動） | P1 | 學生端成員（server 計時、學生端顯示）；教師端成員（老師設定）。學生端成員無法開發，server 與控制台由教師端成員以 `add-countdown-and-reset` 接手；學生頁顯示由 `add-student-countdown-and-reset` 處理 | 已合併，待歸檔（`add-countdown-and-reset`、`add-student-countdown-and-reset`） |
+| csv-export | 匯出活動結果 | P1 | 教師端成員 | 已歸檔（`add-results-csv-export`） |
+| void-submission | D24 作廢 | P1 | 教師端成員（server 與操作畫面，學生端成員無法開發時接手）；學生端頁面提示由 `add-student-void-notice` 處理 | 已合併，待歸檔（`add-submission-void`、`add-student-void-notice`） |
 | challenge-override | O3 結束後改選 | P1 | 學生端成員（最終勝者資料模型）；教師端成員（操作畫面與匯出） | 不做（兩組決定） |
-| question-groups | 題組匯入與整題送出（D10） | P2 | 教師端成員（匯入）；學生端成員（送出與學生端） | 匯入端已含在 guided-notes-import；送出端未開始 |
-| fair-ranking | D14 公平順位 | P2 | 學生端成員（由教師端成員接手） | 實作中（`add-fair-ranking`，含 D25 連鎖重判；學生頁提示另由 `add-student-fair-ranking-notice` 處理） |
-| projection-board | D16 投影看板 | P2 | 教師端成員 | 實作中（`add-projector-board`：`/teacher/board.html`、`GET /api/teacher/presence`） |
+| question-groups | 題組匯入與整題送出（D10） | P2 | 教師端成員（匯入）；學生端成員（送出與學生端） | 已完成：匯入端含在 guided-notes-import，整題送出含在 buzz-in-submission |
+| fair-ranking | D14 公平順位 | P2 | 學生端成員（由教師端成員接手） | 已合併，待歸檔（`add-fair-ranking`，含 D25 連鎖重判；`add-student-fair-ranking-notice`） |
+| projection-board | D16 投影看板 | P2 | 教師端成員 | 已合併，待歸檔（`add-projector-board`：`/teacher/board.html`、`GET /api/teacher/presence`） |
 | teacher-auth | D18 老師密碼驗證，取代各寫入端點的 loopback 檢查（O5） | P0 | 教師端成員 | 已歸檔（`add-teacher-console`） |
 | teacher-console | 教師控制台：登入畫面、活動狀態即時同步、開始與結束搶答（結束需確認）、組別與匯入依階段鎖定 | P0 | 教師端成員 | 已歸檔（`add-teacher-console`） |
 
@@ -166,22 +166,40 @@
 - Q4 SpecKit 對照表列出的其餘 Default 決策（D1～D11、D15、D17、D19、D21～D23）：逐條核對後回覆「照你們的」或指出差異（尚未逐條核對，見回覆草稿）。
 - Q6 Google 服務帳號由誰建立、測試用試算表由誰提供、金鑰如何在組員間傳遞（不得進 repo）。
 
-## 11. 建議的 OpenSpec change 順序
+## 11. OpenSpec change 順序與完成狀態
 
-狀態：✅ 已歸檔／🔶 進行中／⬜ 未開始。
+狀態：✅ 已完成並合併進 main。第一階段的 change 已歸檔（`openspec/changes/archive/`），第二階段已合併、尚待歸檔（`openspec/changes/`）。負責人見 [分工表](team.md)。
 
-1. ✅ `add-api-contract-and-server-skeleton`
-2. ✅ `add-groups-and-student-entry`
-3. ✅ `add-guided-notes-import`（task 5.3 延後，待 `add-export-guided-notes` 一併處理）
-4. ✅ `add-buzz-in-submission`（已合併並歸檔；後續小修：`submissions.clear()` 不清訂閱者、`createApplication` 的 `now` 轉為 Date 傳給 `createSubmissions`）：**只做 server**——題目讀取（供學生端）、送出、鎖定、server 排序、競態處理、每組私有推送；不含畫面。
-5. ✅ `add-student-answering-ui`：學生端題號格、作答、草稿、送出、鎖定同步（依 4 的 API；規劃文件已備，待 apply；只動 `public/student/`，不含結果頁）。
-5a. ✅ `add-results-computation`：`server/results.js` 的 `computeResults()` 第一版（教師端成員，已合併，待歸檔）。
-6. 🔶 `add-student-results`：結束後結果頁（依賴 5a 的 `computeResults()` 與 server 端點公開結果）。
-7. ✅ `add-teacher-console`（含老師登入 D18 與開始／結束搶答；教師端成員實作，已歸檔，取代原本規劃的 `add-teacher-auth`）。
-8. 教師端與資料進出：`add-teacher-monitoring`（監看與結果，登入已不屬於它）、`add-export-guided-notes`（含 Google Sheets 寫回，O6）。
-9. P1：countdown、csv-export（8 欄）、void-submission、challenge-override。
-10. P2：question-groups（送出端）、fair-ranking（含 D25）、projection-board。
+### 第一階段：核心流程（已歸檔）
+
+1. ✅ `add-api-contract-and-server-skeleton`：API 契約、server 骨架、階段與 SSE
+2. ✅ `add-groups-and-student-entry`：組別設定、學生選組進場
+3. ✅ `add-guided-notes-import`：學習單匯入（xlsx、Google 試算表連結）
+4. ✅ `add-teacher-console`：老師登入（D18）、教師控制台、開始與結束搶答
+5. ✅ `add-buzz-in-submission`：搶答送出、server 排序、同組鎖定、題組同時送出
+6. ✅ `add-student-answering-ui`：學生題號格、作答、草稿、鎖定同步
+7. ✅ `add-results-computation`：`server/results.js` 的 `computeResults()`
+8. ✅ `add-teacher-monitoring`：老師即時監看
+9. ✅ `add-student-results`：學生結果頁
+10. ✅ `add-guided-notes-export`：寫回 Google 試算表（O6）、下載 xlsx
+11. ✅ `add-results-csv-export`：下載 CSV（8 欄）
+12. ✅ `add-server-error-logging`：server 未預期錯誤記錄
+
+### 第二階段：共同契約補齊與加分功能（已合併，待歸檔）
+
+13. ✅ `add-submission-void`：老師作廢作答（D24）
+14. ✅ `add-student-void-notice`：學生頁顯示作廢與重送
+15. ✅ `add-countdown-and-reset`：倒數自動結束、重設活動（D19）
+16. ✅ `add-student-countdown-and-reset`：學生頁倒數與重設提示
+17. ✅ `add-fair-ranking`：公平順位與作廢連鎖重判（D14、D25）
+18. ✅ `add-student-fair-ranking-notice`：學生結果頁說明公平順位
+19. ✅ `add-projector-board`：投影看板與各組在線狀態
+20. ✅ `add-student-language-switch`：學生頁繁中／English
+21. ✅ `add-teacher-language-switch`：教師控制台與看板繁中／English
+22. ✅ `fix-student-entry-phase-race`：進場與開始搶答同時發生時畫面退回等待的修正
+
+### 原規劃但未做
+
+- `challenge-override`（O3 結束後改選勝者）：兩組決定不做，不納入共同契約。
 
 每個 change 的 proposal 需寫明 Why、What Changes、Impact，tasks 需小到可獨立驗證。
-
-註：D20 組數上限本組主張 100（真實課堂曾有 64 組），尚未與 SpecKit 組統一；各 change 的測試與文件請不要寫「已統一為 50」。
