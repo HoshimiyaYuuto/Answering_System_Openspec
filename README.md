@@ -6,6 +6,8 @@
 
 全系統共 22 個 change，都已完成並合併進 main：第一階段 12 個完成核心流程（進場、搶答、監看、結果、匯入與匯出），第二階段 10 個補齊共同契約與加分功能（作廢、倒數與重設、公平順位、投影看板、中英文切換）。完整清單與狀態見 [需求探索摘要](docs/explore_summary.md) 第 11 節。
 
+Demo 影片：https://youtu.be/IVRGWu9sA68
+
 ## 功能
 
 | 功能 | 使用者 | 說明 |
@@ -253,3 +255,4 @@ npm run check:capacity
 - [作答紀錄與判定結果](docs/submission-record.md)
 - [驗證紀錄](docs/verification/)
 - [分工表](docs/team.md)
+- [Demo 影片](https://youtu.be/IVRGWu9sA68)
