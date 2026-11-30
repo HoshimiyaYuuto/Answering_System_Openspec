@@ -2,10 +2,10 @@
 
 OpenSpec 組，兩位成員。每個功能是一個 OpenSpec change，一個 change 一個 branch 與 PR，由另一位成員 review 後合併。下表的負責人依 git 提交紀錄整理（`git log --grep=<change 名稱>`）。
 
-| 成員 | 學號 | 角色 | 使用的 AI 代理 |
-| --- | --- | --- | --- |
-| 〔姓名〕（Kai） | 〔學號〕 | 教師端；後期兼學生端與 server | Claude Code |
-| 黃靖庭 | 〔學號〕 | 學生端、server 骨架 | Codex |
+| 成員 | 角色 | 使用的 AI 代理 |
+| --- | --- | --- |
+| 彭翊愷（Kai） | 教師端；後期兼學生端與 server | Claude Code |
+| 黃靖庭 | 學生端、server 骨架 | Codex |
 
 ## 各 change 負責人
 
@@ -54,4 +54,4 @@ OpenSpec 組，兩位成員。每個功能是一個 OpenSpec change，一個 cha
 | [`docs/submission-record.md`](submission-record.md) 作答紀錄與判定結果 | Kai 起草，學生端成員確認作答紀錄欄位 |
 | 與 Spec Kit 組的共同契約對齊 | Kai |
 | README、分工表 | Kai |
-| Demo 影片 | 〔填入〕 |
+| Demo 影片 | 黃靖庭 |
